@@ -25,7 +25,7 @@ Follow these steps to run the project locally.
 **Step 1: Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Sadham1412/Built-Right-.git
 ```
 
 **Step 2: Navigate to the project folder**
